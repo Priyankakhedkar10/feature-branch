@@ -1,0 +1,11 @@
+.background{
+ background-color: rgb(238, 164, 67);
+ padding: 10px;
+}
+.img{
+    border-radius: 20px;
+}
+.container{
+   font-family: 'Times New Roman', Times, serif;
+   padding:50px;
+}
